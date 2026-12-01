@@ -87,4 +87,4 @@ npm run dev
 **(Ensure your .env file is included in .gitignore so your API key is never exposed in public commits.)**
 
 # Author
-[@Aritra](https://github.com/ArixenX)
+[@Aritra](https://github.com/Offsecaritra)
